@@ -31,5 +31,8 @@ Pinchamos ahora en la opción **Python File**
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-05-debug.png)  
 
+Se abre un terminal en la parte de la izquierda y se ejecuta el archivo de python llamando al intérprete de python que teníamos seleccionados (python 3.10 en este caso)
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-06-debug.png)  
 
 
