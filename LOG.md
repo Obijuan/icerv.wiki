@@ -61,5 +61,6 @@ Si ahora volvemos a apretar F10, se ejecuta la siguiente instrucción (que es la
 
 Nos fijamos que ahora el símbolo del play ha cambiado: tiene el icono de play y un bicho (bug). Esto nos permite volver a depurar simplemente con pincharlo de nuevo. La última operación seleccionada es la que queda visible
 
-(TODO: crear entorno virtual!!)
+(TODO: Ejecutar con otro entorno de python)  
+(TODO: crear entorno virtual!!)  
 
