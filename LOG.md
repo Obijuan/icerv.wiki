@@ -27,5 +27,9 @@ Con estas extensiones instaladas, y sin hacer nada adicional se puede ejecutar e
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-04-debug.png)  
 
+Pinchamos ahora en la opción **Python File**
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-05-debug.png)  
+
 
 
