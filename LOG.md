@@ -35,9 +35,21 @@ Se abre un terminal en la parte de la izquierda y se ejecuta el archivo de pytho
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-06-debug.png)  
 
-Si queremos simplemente ejecutar el archivo python rápidamente, siempre podemos pinchar en el botón de play que hay
+Si queremos simplemente ejecutar el archivo python rápidamente, siempre podemos pinchar en el botón de play que hay en la parte superior derecha de la ventana de edición
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-07-run.png)  
+
+Al pinchar, se abre el terminal y se **ejecuta** el archivo con el python actual:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-07-run.png)  
+
+También podemos depurar de una manera rápida. Primero ponemos un breakpoint (1), luego pinchamos en la flecha situada a la derecha del botón de play anterior (2) y seleccionamos la opción **Debug python file**:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-09-debug.png)  
+
+Al hacerlo se abre el terminal y se ejecuta el programa de python en modo **depuración**. Vemos cómo se pasa automáticamente al modo depuración. Nos aparecen los controles de depuración en la parte superior y el programa se para en el primer breakpoint
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-10-debug.png)  
 
 
 
