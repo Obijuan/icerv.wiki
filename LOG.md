@@ -11,7 +11,7 @@ print("Hola...")
 print("Vaamos!")
 ```
 
-Este es el estado en el vs-code (1.90.2)
+Este es el estado en el vs-code (**1.90.2**)
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-01.png)  
 
