@@ -35,4 +35,9 @@ Se abre un terminal en la parte de la izquierda y se ejecuta el archivo de pytho
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-06-debug.png)  
 
+Si queremos simplemente ejecutar el archivo python rápidamente, siempre podemos pinchar en el botón de play que hay
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-07-run.png)  
+
+
 
