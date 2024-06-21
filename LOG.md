@@ -55,3 +55,11 @@ Ahora apretamos en la opción de **step over** (Tecla F10) para ejecutar la inst
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-11-debug.png)
 
+Si ahora volvemos a apretar F10, se ejecuta la siguiente instrucción (que es la última). Aparece el siguiente mensaje: "vaamos!" y, como es la última instrucción, se sale del modo depuración
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-12-debug.png)  
+
+Nos fijamos que ahora el símbolo del play ha cambiado: tiene el icono de play y un bicho (bug). Esto nos permite volver a depurar simplemente con pincharlo de nuevo. La última operación seleccionada es la que queda visible
+
+(TODO: crear entorno virtual!!)
+
