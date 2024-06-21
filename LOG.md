@@ -51,5 +51,7 @@ Al hacerlo se abre el terminal y se ejecuta el programa de python en modo **depu
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-10-debug.png)  
 
+Ahora apretamos en la opción de **step over** (Tecla F10) para ejecutar la instrucción actual. En el terminal vemos que aparece el mensaje "Hola". También vemos cómo ahora se para en la siguiente instrucción, que queda a la espera para ejecutarse
 
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-11-debug.png)
 
