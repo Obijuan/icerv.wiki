@@ -15,4 +15,10 @@ Este es el estado en el vs-code (1.90.2)
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-01.png)  
 
+Estas son las extensiones que tengo instaladas para trabajar con python: **Python**, **Python Debugger**, **Python Environment Manager**, **Pylance**, **isort**
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-02-extensions.png)  
+
+
+
 
