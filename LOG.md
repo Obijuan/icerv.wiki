@@ -19,6 +19,13 @@ Estas son las extensiones que tengo instaladas para trabajar con python: **Pytho
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-02-extensions.png)  
 
+Pinchando en el icono de python de la izquierda se pueden ver los diferentes entornos y versiones de python que están instaladas
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-03-python.png)  
+
+Con estas extensiones instaladas, y sin hacer nada adicional se puede ejecutar el programa `get-rars.py`. Nos vamos a la parte de **depuración** y pinchamos en **Run and Debug**
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-21-vscode-04-debug.png)  
 
 
 
