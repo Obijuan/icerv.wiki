@@ -173,6 +173,12 @@ Se nos crea el fichero `requirements.txt` con TODAS las dependencias. Aunque en 
 
 ## Lint
 
+Para el analisis de los programas en python hay dos utilidades muy extendidas: **flake8** y **pylint**. Vamos a configurar primero pylint. Lo instalamos como ya sabemos. Nos aparecerá como dependencia del paquete, aunque también aparecerán todos el resto de paquetes de los que depende pylint
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-22-pylint.png)  
+
+Primero vamos a utilizar **pylint** desde el terminal. Abrimos el terminal (o usamos el que ya había abierto de la ejecución) y ejecutamos el comando: `pylint get-rars.py`
+
 
 
 ## TODO
