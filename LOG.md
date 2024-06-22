@@ -171,11 +171,13 @@ Se nos crea el fichero `requirements.txt` con TODAS las dependencias. Aunque en 
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-21-req.png)  
 
-## Test unitarios
+## Lint
+
+
 
 ## TODO
+* Format (Black)
 * Depurar con launch.json
 * test unitarios
-* Lint
-* Format (Black)
+
 
