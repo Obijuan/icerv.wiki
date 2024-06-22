@@ -179,9 +179,16 @@ Para el analisis de los programas en python hay dos utilidades muy extendidas: *
 
 Primero vamos a utilizar **pylint** desde el terminal. Abrimos el terminal (o usamos el que ya había abierto de la ejecución) y ejecutamos el comando: `pylint get-rars.py`
 
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-23-pylint.png)  
 
+Vemos cómo nos aparecen varios errores. Y delante del comando ejecutado aparece una cruz roja indicando que se ha ejecutado con errores. Esto es lo bueno del **lint**. Aunque es un programa extremadamente sencillo, hay cosas que se pueden mejorar
+
+Antes de arreglar el código vamos a automatizar esta tarea de **Lint**. No queremos escribirla en el terminal (aunque por supuesto podríamos hacerlo)
+
+(TODO); Automatizar Lint
 
 ## TODO
+* Automatizar Lint
 * Format (Black)
 * Depurar con launch.json
 * test unitarios
