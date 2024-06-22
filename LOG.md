@@ -115,6 +115,10 @@ Ahora ejecutammos el script `get-rars.py`:
 
 Vemos que en el terminal efectivamente estamos dentro del entorno virtual **.venv**
 
+Lo interesante es que podemos ver qué paquetes hay instalados en el entorno virtual. Por defecto no hay ninguno, salvo pip y setuptools
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-12-python-venv.png)  
+
 
 
 
