@@ -61,6 +61,64 @@ Si ahora volvemos a apretar F10, se ejecuta la siguiente instrucción (que es la
 
 Nos fijamos que ahora el símbolo del play ha cambiado: tiene el icono de play y un bicho (bug). Esto nos permite volver a depurar simplemente con pincharlo de nuevo. La última operación seleccionada es la que queda visible
 
-(TODO: Ejecutar con otro entorno de python)  
-(TODO: crear entorno virtual!!)  
+# Sábado, 22-Junio-2022
+
+## Cambiando el entorno de python
+
+Los ejemplos anteriores se han ejecutado con el entorno de python 3.10.2, que es el que estaba por defecto. Pero esto lo podemos cambiar. Podemos seleccionar cualquier de los que tengamos instalados en el sistema. Pinchamos en el icono de python de la parte izquierda, y nos aparecerá en el lateral izquierdo todos los entornos python disponibles
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-01-python-env.png)  
+
+En la parte superior aparece el entorno actual (y también lo vemos en la esquina inferior derecha). Vamos a Ejecutar el script de pruebas pero usando python 3.8, por ejemplo. Para ello seleccionamos python 3.8.18 y pinchamos en el icono de la estrella
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-02-python-env.png) 
+
+Al hacerlo nos cambia el entorno por defecto, y lo vemos reflejado en el laterior izquierdo (parte superior) y también en la esquina inferior derecha
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-03-python-env.png)
+
+Si ahora ejecutamos el script como ya sabemos hacer, el entorno que se usa es 3.8.18 y NO el anterior 3.10.2
+
+## Usando entornos virtuales
+
+Lo interesante de todo esto es que podemos crear los entornos virtuales fácilmente, sin usar la línea de comandos. Para ello pinchamos en el icono de python (como antes), y le damos al icono '+' que está en la izquierda de **Venv**
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-04-python-venv.png)  
+
+Se nos abre un desplegable en el que está señalado el entorno de python actual. Seleccionamos la versión de python que queremos incluir en nuestro entorno virtual. Por ejemplo la última: python 3.10.12
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-05-python-venv.png)  
+
+Nos aparece una notificación en la parte interior indicando que se está creando el entorno virtual de python. Nos aparecerá otra en paralelo que nos dice si queremos seleccionar este entorno para trabjar con él
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-06-python-venv.png)  
+
+De momento pinchamos en **NO**, para hacerlo manualmente
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-07-python-venv.png) 
+
+Vemos que nos aparece ahora el nuevo entorno virtual dentro de la carpeta **Venv**:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-08-python-venv.png) 
+
+Y se comporta como otro entorno más. Así que lo podemos seleccionar pinchando en la estrella
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-09-python-venv.png)  
+
+Ese entorno virtual es nuestro python por defecto! Si miramos los archivos vemos que se ha creado la carpeta **.venv**, que es la que contiene nuestro entorno virtual
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-10-python-venv.png)  
+
+Ahora ejecutammos el script `get-rars.py`:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-11-python-venv.png)  
+
+Vemos que en el terminal efectivamente estamos dentro del entorno virtual **.venv**
+
+
+
+
+  
+
+
 
