@@ -119,10 +119,41 @@ Lo interesante es que podemos ver qué paquetes hay instalados en el entorno vir
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-12-python-venv.png)  
 
+## Instalando paquetes
 
+La instalación de paquetes es **muy fácil**!!! Seleccionamos el entorno donde queremos instalar los paquetes y pinchamos en la lupa:
 
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-13-python-install.png)  
 
+Escribirmos el nombre del paquete a instalar, o bien cualquier otro nombre para hacer una búsqueda. Vamos a probar a instalar el paquete **colorama**
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-14-python-install.png)  
+
+Pinchamos en **colorama** y se nos instala automáticamente. Ahora lo podemos ver dentro del entorno:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-15-python-install.png)  
+
+Vamos a comprobar que funciona. Modificamos el código para imprimir mensajes en color, siguiendo la API de colorama:
+
+```python
+from colorama import Fore, Style
+
+print("Hola...")
+print("Vaamos!")
+print(Fore.RED + "Texto en Rojo!!")
+print(Fore.GREEN + "Texto en verde")
+print(Style.RESET_ALL)
+print("Normal")
+```
   
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-17-colorama.png)  
+
+> [!NOTE] 
+> Podría ocurrir que no detecte el módulo `colorama` y que el editor lo muestre subrayado con error. En ese caso cerrar el proyecto y volver a abrirlo para que se refresque todo
+
+Ahora ya lo podemos ejecutar con normalidad, y veremos los textos en color:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-18-colorama.png)  
 
 
 
