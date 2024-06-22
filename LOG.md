@@ -155,10 +155,25 @@ Ahora ya lo podemos ejecutar con normalidad, y veremos los textos en color:
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-18-colorama.png)  
 
+## Eliminar paquetes
+
+Los paquetes se desinstalan muy fácilmente. Sólo hay que seleccionar el paquete en cuestión y pinchar en el icono de la basura
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-19-uninstall.png)  
+
+## Mostrar las dependencias
+
+Al seleccionar un paquete tenemos la opción de volcar a un fichero todas las dependencias:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-20-req.png)  
+
+Se nos crea el fichero `requirements.txt` con TODAS las dependencias. Aunque en este ejemplo sólo hay una única dependencia (colorama)
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-21-req.png)  
+
+## Test unitarios
 
 ## TODO
-* Eliminar paquetes del entorno virtual
-* Mostrar las dependencias
 * Depurar con launch.json
 * test unitarios
 * Lint
