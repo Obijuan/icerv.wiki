@@ -156,4 +156,11 @@ Ahora ya lo podemos ejecutar con normalidad, y veremos los textos en color:
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-22-vscode-18-colorama.png)  
 
 
+## TODO
+* Eliminar paquetes del entorno virtual
+* Mostrar las dependencias
+* Depurar con launch.json
+* test unitarios
+* Lint
+* Format (Black)
 
