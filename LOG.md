@@ -61,7 +61,7 @@ Si ahora volvemos a apretar F10, se ejecuta la siguiente instrucción (que es la
 
 Nos fijamos que ahora el símbolo del play ha cambiado: tiene el icono de play y un bicho (bug). Esto nos permite volver a depurar simplemente con pincharlo de nuevo. La última operación seleccionada es la que queda visible
 
-# Sábado, 22-Junio-2022
+# Sábado, 22-Junio-2024
 
 ## Cambiando el entorno de python
 
@@ -185,10 +185,16 @@ Vemos cómo nos aparecen varios errores. Y delante del comando ejecutado aparece
 
 Antes de arreglar el código vamos a automatizar esta tarea de **Lint**. No queremos escribirla en el terminal (aunque por supuesto podríamos hacerlo)
 
-(TODO); Automatizar Lint
+# Domingo, 23-Junio-2024
+
+## Automatizar Lint
+
+Vamos a configurar una tarea para que se ejecute el comando `pylint get-rars.py`. Pinchamos en **Terminar/Run Task**
+
+(Screenshot)  
+
 
 ## TODO
-* Automatizar Lint
 * Format (Black)
 * Depurar con launch.json
 * test unitarios
