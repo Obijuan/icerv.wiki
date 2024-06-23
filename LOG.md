@@ -231,7 +231,74 @@ Se nos abre el terminal y se ejecuta el comando. Ahí podemos ver el mensaje `He
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-07-lint.png)  
 
+Editamos el fichero `task.json` para modifar la tarea `echo` por `Lint`, y que se ejecute el comando `pylint get-rars.py` (o también el comando equivalente `python -m pylint get-rars.py`
 
+Esta es el nuevo `tasks.json`:
+
+```json
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Lint",
+            "detail": "pylint",
+            "type": "shell",
+            "command": "${command:python.interpreterPath}",
+            "args": ["-m", "pylint", "get-rars.py"],
+        }
+    ]
+}
+``` 
+
+El **comando** que se ejecuta se le pasa a través de una variable del sistema de vscode:  `${command:python.interpreterPath}` que tiene el path del intérprete de python que tenemos seleccionado. Los **argumentos** se pasan como un array de cadenas. Cada elemento es uno de los parámetros que pasamos, que en la linea de comandos van separados por espacios. En este caso estamos ejecutando `python -m pylint get-rars.py`
+
+Para ejecutarlo lo hacemos igual que con la tarea `echo`. Pinchamos en `Terminar/Run Task`. Ahí nos aparece la nueva tarea: **Lint**
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-08-lint.png)  
+
+Al pinchar nos vuelve a aparecer un desplegable, donde indicamos la opción `continue without scanning the task output`. Pinchamos en ella...y se nos ejecuta el lint
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-09-lint.png)  
+
+## Configurando el Lint
+
+Ya tenemos el comando `pylint get-rars.py` automatizado, pero ahora vamos a integrarlo mejor con el vscode. Configuramos la tarea de lint para que se parsee el mensaje de salida y obtener la línea donde se produce el error, para que se nos indique directamente en el código. Este es el nuevo `tasks.json`:
+
+```json
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Lint",
+            "detail": "pylint",
+            "type": "shell",
+            "command": "${command:python.interpreterPath}",
+            "args": ["-m", "pylint", "get-rars.py"],
+            "problemMatcher": {
+		        "owner": "python",
+		        "fileLocation": [
+			        "relative",
+			        "${workspaceFolder}"
+		        ],
+		        "pattern": {
+			        "regexp": "^(.*):(\\d+):(\\d+):\\s+(W|E|C).+:\\s+(.*)$",
+			        "file": 1,
+			        "line": 2,
+			        "column": 3,
+			        "severity": 4,
+			        "message": 5
+		        }
+	        }
+        }
+    ]
+}
+```
+
+Se ha añadido la propiedad **problemMatcher** que es la que parsea y extrae la información para que el vscode muestre la línea del error, así como el propio error
+
+Ahora, además, como hemos configurado esa propiedad, al ejecutar la tarea `Lint` ya no nos preguntará nada más... directamente la ejecutará, parseará el resultado y nos lo mostrará gráficamente
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-10-lint.png)  
 
 ## TODO
 * Format (Black)
