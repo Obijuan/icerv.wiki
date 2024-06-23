@@ -576,5 +576,45 @@ Al ejecutarlo esto es lo que se muestra:
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-vscode-22-test.png)  
 
-(TODO)  
+Este es el primer test unitario para `get_rars.py`. Simplemente se comprueba que la salida de la función main() sea la correcta. En el test se redirije la salida estándar y se lee en una variable, para compararla con la que debe ser
+
+```python
+"""Testing the get_rars modules"""
+
+import unittest
+from unittest.mock import patch
+from io import StringIO
+
+
+# -- Module to test
+import get_rars as gr
+
+
+class TestInitial(unittest.TestCase):
+    """Initial tests"""
+
+    # -- Redirect the standard output
+    @patch("sys.stdout", new_callable=StringIO)
+    def test_main_output(self, stdout):
+        """Testing the output of the main function"""
+
+        # -- Function to test
+        gr.main()
+
+        # -- Read its stdoutput
+        output = stdout.getvalue()
+
+        # -- Check the output
+        self.assertEqual(output, "Hola...\n")
+
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
+Cosas pendientes que todavía no se como hacer:
+* Tener el test en un directorio separado... tengo lio con los paths...
+* Utilizar el vscode para mostrar el resultado de los tests... no consigo que funcione
+
+
 
