@@ -427,9 +427,18 @@ Ejecutamos el formateador:
 
 Nos indica que no se ha modificado nada porque el código ya está bien formateado
 
+## Depurar con launch.json
+
+Ya sabemos depurar los programas, de manera fácil. Pero vamos a configurarlo manualmente porque tenemos más opciones para, y también porque nos servirá para depurar otros programas que no están en python
+
 
 ## TODO
 * Depurar con launch.json
-* test unitarios
 
+
+## TODO: Test unitarios
+
+https://docs.python.org/3/library/unittest.html
+
+Hay dos frameworks: unittest y pytest. El primero está integrado en el estándar de python. El segundo es el que se usa en apio/icm
 
