@@ -431,10 +431,7 @@ Nos indica que no se ha modificado nada porque el código ya está bien formatea
 
 Ya sabemos depurar los programas, de manera fácil. Pero vamos a configurarlo manualmente porque tenemos más opciones para, y también porque nos servirá para depurar otros programas que no están en python
 
-
-## TODO
-* Depurar con launch.json
-
+(TODO)  
 
 ## TODO: Test unitarios
 
