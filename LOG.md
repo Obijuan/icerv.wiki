@@ -529,5 +529,52 @@ Y lo ejecutamos (sin poner Breakpoints):
 
 Ahora vemos qué método de qué clase se está ejecutando
 
+He modificado el test para incluir las funciones `setUp()` y `tearDown()` que se ejecutan al comienzo y al final de cada uno de los test dentro de la clase
+
+```python
+"""Simple test for the get_rars script"""
+
+import unittest
+
+
+class Test1(unittest.TestCase):
+    """Initial tests"""
+
+    # -- Se ejecuta antes de cualquier test
+    def setUp(self):
+        """Configurar el test"""
+        print("-> Setup!!")
+
+    # -- Se ejecuta al finalizar cada test
+    def tearDown(self):
+        """Limpiar el test"""
+        print("->Fin!")
+
+    # --- All the test methods defined should start with
+    # --- the name "test"
+
+    def test_msg1(self):
+        """Testing1"""
+
+        a = True
+        self.assertTrue(a)
+
+    def test_msg2(self):
+        """Testing2"""
+
+        a = 5
+        b = 5
+        self.assertEqual(a, b)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+```
+
+Al ejecutarlo esto es lo que se muestra:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-vscode-22-test.png)  
+
 (TODO)  
 
