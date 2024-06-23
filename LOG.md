@@ -468,6 +468,7 @@ Y la depuración comienza!!!
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-launch-19-debug.png)  
 
+Lo interesante es que ahora sólo hay que abrir el fichero python a depurar, poner un breakpoint y darle al F5. La depuración comienza muy rápido! También, al tenerlo en el launch.json, se pueden costumizar muchas opciones
 
 ## Test unitarios
 
