@@ -510,6 +510,24 @@ Lo bueno es que lo podemos ejecutar directamente. Este es el resultado:
 
 Se ejecutan los test y como se pasan, el resultado muestra OK. Lo interesante de esto es que podemos poner un Breakpoint y seguir el flujo de los tests!!
 
+Para que sea más verboso, hay que ejecutar el test con el flag -v. Lo he añadido en el fichero `launch.json` como la configuración `Test`:
+
+```json
+{
+    "name": "Test",
+    "type": "debugpy",
+    "request": "launch",
+    "program": "${file}",
+    "args": ["-v"],
+    "console": "integratedTerminal"
+}
+```
+
+Y lo ejecutamos (sin poner Breakpoints):
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-vscode-21-test.png)  
+
+Ahora vemos qué método de qué clase se está ejecutando
 
 (TODO)  
 
