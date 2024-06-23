@@ -431,9 +431,47 @@ Nos indica que no se ha modificado nada porque el código ya está bien formatea
 
 Ya sabemos depurar los programas, de manera fácil. Pero vamos a configurarlo manualmente porque tenemos más opciones para, y también porque nos servirá para depurar otros programas que no están en python
 
-(TODO)  
+Pinchamos en la parte de depuración y luego en **create a launch.json file**
 
-## TODO: Test unitarios
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-launch-14-debug.png)  
+
+En el desplegable que aparece pinchamos en **Python Debugger**
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-launch-15-debug.png)  
+
+Y ahora en **Python File**
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-launch-16-debug.png)  
+
+Se nos crea el fichero `.vscode/launch.json`:
+
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
+```
+
+Ahora ya podemos depurar. Ponemos un Breakpoint y ejecutamos la tarea: "Python Debugger: Current File"
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-launch-18-debug.png)  
+
+Y la depuración comienza!!!
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-launch-19-debug.png)  
+
+
+## Test unitarios
+
+(TODO)  
 
 https://docs.python.org/3/library/unittest.html
 
