@@ -392,8 +392,43 @@ La tarea de lint que tenemos hasta ahora sólo actúa en el fichero `get_rars.py
 }
 ```
 
+## Formateando el codigo (Black)  
+
+Una utilidad muy interesante en python es el paquete **black**, que formatea automáticamente el código para cumplir con los códigos de estilo. Para utilizarlo instalamos el paquete `black` como ya sabemos, y ejecutamos en la consola `python -m black get_rars.py`
+
+En el archivo `task.json` añadimos una nueva configuración:
+
+```json
+{
+            "label": "Format",
+            "detail": "black",
+            "type": "shell",
+            "command": "${command:python.interpreterPath}",
+            "args": ["-m", "black", "${file}"],
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": false,
+                "clear": true, 
+            },
+            "problemMatcher": []
+        }
+```
+
+Ahora al ejecutar la opción **Terminal/Run Tasks** nos aparecen las dos tareas configuradas
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-12-black.png)  
+
+Ejecutamos el formateador:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-13-black.png)  
+
+Nos indica que no se ha modificado nada porque el código ya está bien formateado
+
+
 ## TODO
-* Format (Black)
 * Depurar con launch.json
 * test unitarios
 
