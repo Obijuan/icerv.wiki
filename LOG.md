@@ -478,5 +478,38 @@ Yo de momento voy a usar `unittest`. Primero tengo que aprender a utilizarlo... 
 
 https://docs.python.org/3/library/unittest.html
 
+Comienzo primero con un test hola mundo para entender bien cómo funciona el modulo unittest. Este es el código: (test.py)
+
+```python
+"""Simple test for the get_rars script"""
+
+import unittest
+
+
+class Test1(unittest.TestCase):
+    """Initial tests"""
+
+    # --- All the test methods defined should start with
+    # --- the name "test"
+
+    def test_msg1(self):
+        """Testing..."""
+
+        a = True
+        self.assertTrue(a)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+```
+
+Lo bueno es que lo podemos ejecutar directamente. Este es el resultado:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-vscode-20-test.png)  
+
+Se ejecutan los test y como se pasan, el resultado muestra OK. Lo interesante de esto es que podemos poner un Breakpoint y seguir el flujo de los tests!!
+
+
 (TODO)  
 
