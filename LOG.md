@@ -300,6 +300,98 @@ Ahora, además, como hemos configurado esa propiedad, al ejecutar la tarea `Lint
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-10-lint.png)  
 
+Por último cambiamos la presentación. Queremos que se limpie el terminal antes de ejecutar el comando, y que NO salga el mensaje final. Todo esto lo configuramos en la propiedad **presentation**
+
+```json
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Lint",
+            "detail": "pylint",
+            "type": "shell",
+            "command": "${command:python.interpreterPath}",
+            "args": ["-m", "pylint", "get-rars.py"],
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": false,
+                "clear": true, 
+            },
+            "problemMatcher": {
+		        "owner": "python",
+		        "fileLocation": [
+			        "relative",
+			        "${workspaceFolder}"
+		        ],
+		        "pattern": {
+			        "regexp": "^(.*):(\\d+):(\\d+):\\s+(W|E|C).+:\\s+(.*)$",
+			        "file": 1,
+			        "line": 2,
+			        "column": 3,
+			        "severity": 4,
+			        "message": 5
+		        }
+	        }
+        }
+    ]
+}
+```
+
+Con esto ¡ya lo tenemos listo!
+
+## Eliminado los errores del Lint
+
+Ahora que ya lo tenemos integrado, vamos a solucionar los problemas del lint. El Lint nos dice que hay que añadir documentación al inicio, así como modificar el nombre del fichero. Lo solucionamos y volvemos a lanzar el lint:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-11-lint.png)  
+
+Ahora ya no aparece ningún error!!
+
+## Configurando Lint para cualquier fichero
+
+La tarea de lint que tenemos hasta ahora sólo actúa en el fichero `get_rars.py`. Para que actúe en el fichero que tenemos abierto en el editor modificamos el fichero `task.json` para utilizar la variable del sistema `${file}`. Así es como queda el `task.json` definitivo:
+
+```json
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Lint",
+            "detail": "pylint",
+            "type": "shell",
+            "command": "${command:python.interpreterPath}",
+            "args": ["-m", "pylint", "${file}"],
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": false,
+                "clear": true, 
+            },
+            "problemMatcher": {
+		        "owner": "python",
+		        "fileLocation": [
+			        "relative",
+			        "${workspaceFolder}"
+		        ],
+		        "pattern": {
+			        "regexp": "^(.*):(\\d+):(\\d+):\\s+(W|E|C).+:\\s+(.*)$",
+			        "file": 1,
+			        "line": 2,
+			        "column": 3,
+			        "severity": 4,
+			        "message": 5
+		        }
+	        }
+        }
+    ]
+}
+```
+
 ## TODO
 * Format (Black)
 * Depurar con launch.json
