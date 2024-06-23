@@ -472,9 +472,11 @@ Lo interesante es que ahora sólo hay que abrir el fichero python a depurar, pon
 
 ## Test unitarios
 
-(TODO)  
+Para los tests unitarios en python existen dos frames principales: unittest y pytest. El primero es el estándar de python, y está integrado su biblioteca estándar. El segundo se instala a parte. Este segundo es el usado en apio/icm... 
+
+Yo de momento voy a usar `unittest`. Primero tengo que aprender a utilizarlo... voy a empezar a leer aquí:
 
 https://docs.python.org/3/library/unittest.html
 
-Hay dos frameworks: unittest y pytest. El primero está integrado en el estándar de python. El segundo es el que se usa en apio/icm
+(TODO)  
 
