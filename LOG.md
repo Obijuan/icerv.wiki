@@ -203,6 +203,8 @@ Y luego `Others`
 
 Se nos crea el fichero `tasks.json`, dentro de la carpeta `.vscode`, con una tarea "hola mundo". Esta tarea se llama `echo` y simplemente ejecuta el comando `echo Hello` en un terminal. 
 
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-04-lint.png)  
+
 Este es el fichero:
 
 ```json
@@ -217,9 +219,17 @@ Este es el fichero:
     ]
 }
 ```
+Para comprobar su funcionamiento lo vamos a ejecutar. Pinchamos en ```Terminal/Run task```, y en el desplegable que aparece veremos la nueva tarea creada: **echo**
 
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-05-lint.png)  
 
-![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-04-lint.png)  
+La ejecutamos. En el nuevo desplegable pinchamos en la primera opción: `continue without scanning the task output` 
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-06-lint.png)  
+
+Se nos abre el terminal y se ejecuta el comando. Ahí podemos ver el mensaje `Hello`
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-07-lint.png)  
 
 
 
