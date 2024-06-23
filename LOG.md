@@ -189,9 +189,38 @@ Antes de arreglar el código vamos a automatizar esta tarea de **Lint**. No quer
 
 ## Automatizar Lint
 
-Vamos a configurar una tarea para que se ejecute el comando `pylint get-rars.py`. Pinchamos en **Terminar/Run Task**
+Vamos a configurar una tarea para que se ejecute el comando `pylint get-rars.py`. Pinchamos en **Terminar/Run Task**. Se nos abre un desplegable. Seleccionamos la opción `Configure a task`
 
-(Screenshot)  
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-01-lint.png)  
+
+En el siguiente desplegable seleccionamos `Create tasks.json from template`
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-02-lint.png)  
+
+Y luego `Others`
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-03-lint.png)  
+
+Se nos crea el fichero `tasks.json`, dentro de la carpeta `.vscode`, con una tarea "hola mundo". Esta tarea se llama `echo` y simplemente ejecuta el comando `echo Hello` en un terminal. 
+
+Este es el fichero:
+
+```json
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "echo",
+            "type": "shell",
+            "command": "echo Hello"
+        }
+    ]
+}
+```
+
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-23-task-04-lint.png)  
+
 
 
 ## TODO
