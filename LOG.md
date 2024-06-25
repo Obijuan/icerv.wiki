@@ -696,7 +696,7 @@ Para depurar un test hacemos lo siguiente: ponemos al menos un breakpoint, y pin
 
 Se nos abre la parte de depuración, se para el programa en el breakpoint. Ya podemos depurar con normalidad!!
 
-![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-08-test-debug.png)  
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-09-test-debug.png)  
 
 ## Test unitarios en directorio separado
 
