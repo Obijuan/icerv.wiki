@@ -655,4 +655,7 @@ En este caso sólo tenemos un único test: **test_main_output**, pero normalment
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-04-test.png)  
 
+Al ejecutar el test se nos marcan con un check verde, en diferentes lugares, que el test se ha ejecutado correctamente. También vemos el resultado en la consola. En este caso todo ha funcionado bien: el test se ha pasado
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-05-test.png)  
 
