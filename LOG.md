@@ -616,5 +616,43 @@ Cosas pendientes que todavía no se como hacer:
 * Tener el test en un directorio separado... tengo lio con los paths...
 * Utilizar el vscode para mostrar el resultado de los tests... no consigo que funcione
 
+# Martes, 25-Junio-2024
+
+## Test unitarios
+
+Voy a leer esta documentación:
+https://code.visualstudio.com/docs/python/testing
+
+El problema está en la detección de los tests. En la ventana **output**, si seleccionamos **python** vemos lo que está ocurriendo:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-01-test.png)  
+
+(En esta ventana me he llevao **output** a la parte derecha)  
+
+> [!NOTE] 
+> Para volver a lanzar la detección de los test hay que abrir la paleta (Ctrl+shift+P) y ejecutar **Test: Refresh Tests**
+
+Estos son los mensaje de error de interés:
+
+```
+2024-06-25 20:25:19.965 [info] > ./.venv/bin/python -m pytest -p vscode_pytest --collect-only
+2024-06-25 20:25:19.965 [info] cwd: .
+2024-06-25 20:25:19.984 [error] /home/obijuan/Develop/icerv/.venv/bin/python: No module named pytest
+[...]
+```
+
+OK... aunque no esté usando el framework pytest... parece que la extensión lo usa para detectar los tests... Lo que no se es como añadir los tests manualmente... que también se podría hacer....
+
+OK... no vo ninguna opción para hacerlo manualmente... hay que pasar siempre un patrón para detectar los tests... Así que voy a instalar el pytest y a repetir todo...
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-02-test.png)  
+
+Ahora síiiii!!! Ya me detecta el test. Ha detectado un test. Si ahora nos vamos a la zona de test vemos lo siguiente:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-03-test.png)  
+
+En este caso sólo tenemos un único test: **test_main_output**, pero normalmente tendremos varios. Vemos que si tenemos abierto el fichero de los test en el editor nos aparece un botón de **play** verde en el test. Lo podemos ejecutar desde ahí. O tmbién le podemos dar al icono en la parte superior para ejecutar **todos** los test
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-04-test.png)  
 
 
