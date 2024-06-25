@@ -702,13 +702,19 @@ Se nos abre la parte de depuración, se para el programa en el breakpoint. Ya po
 
 Voy a ver cómo meter los tests en un directorio propio, para no mezclarlos con el resto de ficheros python. Creo el directorio `tests` y comienzo las pruebas
 
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-10-test.png)  
 
+¡Ya lo tengo funcionando! Según leo en la documentación, para que se detecten los test en la nueva carpeta `tests` hay que cambiarlo en el fichero `settings.json` y añair el fichero `__init.py__` (vacio) en la carpeta `tests`
 
+Con este se refrescan los tests, los detecta y se ejecutan con normalidad
 
+Lo mismo con la depuración de los tests...
+
+Ya lo tengo todo listo para seguir implementando la utilidad **get_rars.py**
 
 
  
 
 ## TODO
-* Meter tests en un directorio separado
+
 
