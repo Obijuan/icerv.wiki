@@ -659,3 +659,56 @@ Al ejecutar el test se nos marcan con un check verde, en diferentes lugares, que
 
 ![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-05-test.png)  
 
+Si queremos borrar los resultados de los test, pinchamos en el icono de limpiar la ventana:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-06-test.png) 
+
+Y todo se reinicia
+
+La configuración de los test se encuentra en el fichero  `settings.json` en el directorio `.vscode`
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-07-test.png)  
+
+```json
+{
+    "python.testing.unittestArgs": [
+        "-v",
+        "-s",
+        ".",
+        "-p",
+        "test_*.py"
+    ],
+    "python.testing.pytestEnabled": false,
+    "python.testing.unittestEnabled": true
+}
+```
+
+El primer elemento es un array con los parámetros a pasar al módulo unitest en la línea de comandos. Esta es la descripción de cada grupo:
+* '-v': Modo verboso
+* "-s .": Ejecutar los test en el directorio actual (root)
+* "-p test_*.py": Nombre de los tests a ejecutar
+
+## Depurando los tests unitarios
+
+Para depurar un test hacemos lo siguiente: ponemos al menos un breakpoint, y pinchamos en el icono de debug dentro de la parte de test (en la parte izquierda). También podemos usar el botón derecho en el botón verde de play en el editor de código del test:
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-08-test-debug.png)  
+
+Se nos abre la parte de depuración, se para el programa en el breakpoint. Ya podemos depurar con normalidad!!
+
+![](https://github.com/Obijuan/icerv/blob/main/wiki/Log/2024-06-25-vscode-08-test-debug.png)  
+
+## Test unitarios en directorio separado
+
+Voy a ver cómo meter los tests en un directorio propio, para no mezclarlos con el resto de ficheros python. Creo el directorio `tests` y comienzo las pruebas
+
+
+
+
+
+
+ 
+
+## TODO
+* Meter tests en un directorio separado
+
